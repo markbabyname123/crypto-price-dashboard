@@ -1,0 +1,54 @@
+{
+  "publisher": "DRV Staffing LLC",
+  "contact_email": "daniel@drvstaffing.com",
+  "adsense_client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "adsense_slots": {
+    "top": "",
+    "mid": "",
+    "bottom": ""
+  },
+  "legal_date": "2026-12-08",
+  "name": "Crypto Price Dashboard",
+  "slug": "crypto-price-dashboard",
+  "site_url": "https://crypto-price-dashboard.pages.dev",
+  "ga4_id": "G-QPTKMD37QK",
+  "indexnow_key": "46d6f56b63847433bccf4d9d1a7c1dc1",
+  "description": "Top 50 crypto prices, 24h and 7-day movers, trending coins and the Fear & Greed Index, refreshed automatically from CoinGecko and alternative.me.",
+  "og_tagline": "Top 50 prices, movers, trending coins and the Fear & Greed Index",
+  "theme_color": "#1d4ed8",
+  "favicon_text": "₿",
+  "jsonld_type": "WebApplication",
+  "app_category": "FinanceApplication",
+  "changefreq": "hourly",
+  "about_paras": [
+    "Crypto Price Dashboard is a free, fast overview of the cryptocurrency market: prices and market caps for the 50 largest coins, the biggest 24-hour and 7-day movers, the coins people are searching for, and the Crypto Fear &amp; Greed Index.",
+    "Each coin has its own page with a 7-day chart, supply figures, all-time-high distance and a price converter. Stablecoins are labeled so they do not distort the movers lists."
+  ],
+  "sources": [
+    {
+      "name": "CoinGecko public API",
+      "url": "https://www.coingecko.com/en/api",
+      "note": "prices, market caps, volumes, 7-day sparklines, trending searches"
+    },
+    {
+      "name": "alternative.me Crypto Fear & Greed Index",
+      "url": "https://alternative.me/crypto/fear-and-greed-index/",
+      "note": "daily sentiment score"
+    }
+  ],
+  "update_note": "The data refreshes automatically about every 3 hours. The time of the last refresh is shown at the top of the page.",
+  "disclaimer": "Nothing on this site is financial advice. Cryptocurrency is highly volatile.",
+  "footer_note": "Data: CoinGecko and alternative.me. Not financial advice.",
+  "privacy_thirdparty": "All market data is fetched by our build server and stored in the page, so your browser does not contact CoinGecko or alternative.me when you visit.",
+  "faq": [
+    [
+      "Why don't the prices move while I watch?",
+      "The page is a snapshot that refreshes automatically about every 3 hours, not a live ticker. The badge at the top shows when the figures were fetched."
+    ],
+    [
+      "What is the Fear & Greed Index?",
+      "A daily 0 to 100 crypto sentiment score published by alternative.me, built from volatility, momentum and volume, social media, surveys, Bitcoin dominance and search trends."
+    ]
+  ],
+  "data_date": "2026-12-08"
+}
