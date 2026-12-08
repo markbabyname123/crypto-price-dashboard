@@ -2,7 +2,7 @@
 
 Top 50 crypto prices, 24h and 7-day movers, 7-day movers and the Fear & Greed Index, refreshed automatically from alternative.me.
 
-- Live: https://crypto-price-dashboard.pages.dev/  (Cloudflare Pages project `crypto-price-dashboard`, account c52d4a99df796c54e477605f02dbfcf8)
+- Live: https://cryptopricedashboard.com/  (Cloudflare Pages project `crypto-price-dashboard`, account c52d4a99df796c54e477605f02dbfcf8)
 - Owner: DRV Staffing LLC (Daniel Vahab). Cost: $0 (GitHub Actions free minutes + Cloudflare Pages free tier).
 - Updates: GitHub Actions workflow `.github/workflows/update.yml`, every 3 hours, plus a manual **Run workflow** button (Actions tab). It refreshes the data, rebuilds and redeploys. Nothing depends on any personal computer or assistant.
 
