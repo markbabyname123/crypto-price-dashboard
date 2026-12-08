@@ -126,7 +126,19 @@ def foot_block(cfg):
     links = [("/", "Home"), ("/about/", "About"), ("/privacy/", "Privacy"), ("/contact/", "Contact")]
     nav = "".join(f'<a href="{h}">{t}</a>' for h, t in links)
     return (f'<footer class="sk-foot" aria-label="Site links"><nav>{nav}</nav>'
-            f'<p>&copy; {year} {esc(cfg.get("publisher",""))}. {esc(cfg.get("footer_note",""))}</p></footer>')
+            f'<p>&copy; {year} {esc(cfg.get("publisher",""))}. {esc(cfg.get("footer_note",""))}</p></footer>' + RECALC_SHIM)
+
+
+# Makes every calculator/filter recalculate for autofilled and browser-restored values too:
+# a "change" without a preceding "input" (some autofill paths) is replayed as "input", and values the browser
+# restores on reload/back (no events at all) are replayed once after load.
+RECALC_SHIM = ("""<script>(function(){var F='__skv';function sync(t){try{t[F]=t.value}catch(e){}}
+document.addEventListener('input',function(e){sync(e.target)},true);
+document.addEventListener('change',function(e){var t=e.target;if(!t||t.tagName==='SELECT'||!('value' in t))return;if(t[F]!==t.value){sync(t);t.dispatchEvent(new Event('input',{bubbles:true}))}},true);
+function replay(){var els=document.querySelectorAll('input,select,textarea');for(var i=0;i<els.length;i++){var t=els[i],d=false;
+if(t.type==='checkbox'||t.type==='radio'){d=t.checked!==t.defaultChecked}else if(t.tagName==='SELECT'){for(var j=0;j<t.options.length;j++){if(t.options[j].selected!==t.options[j].defaultSelected){d=true;break}}}else if(t.type!=='hidden'&&t.type!=='file'){d=t.value!==t.defaultValue}
+if(d){sync(t);t.dispatchEvent(new Event('input',{bubbles:true}));t.dispatchEvent(new Event('change',{bubbles:true}))}}}
+window.addEventListener('pageshow',function(){setTimeout(replay,0)});})();</script>""")
 
 
 def page_title(text):

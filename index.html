@@ -715,6 +715,12 @@ document.addEventListener("keydown",function(e){
 window.addEventListener("hashchange",route);
 route();
 </script>
-<!--SITEKIT:FOOT:START--><footer class="sk-foot" aria-label="Site links"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav><p>&copy; 2026 DRV Staffing LLC. Data: CoinGecko and alternative.me. Not financial advice.</p></footer><!--SITEKIT:FOOT:END-->
+<!--SITEKIT:FOOT:START--><footer class="sk-foot" aria-label="Site links"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav><p>&copy; 2026 DRV Staffing LLC. Data: CoinGecko and alternative.me. Not financial advice.</p></footer><script>(function(){var F='__skv';function sync(t){try{t[F]=t.value}catch(e){}}
+document.addEventListener('input',function(e){sync(e.target)},true);
+document.addEventListener('change',function(e){var t=e.target;if(!t||t.tagName==='SELECT'||!('value' in t))return;if(t[F]!==t.value){sync(t);t.dispatchEvent(new Event('input',{bubbles:true}))}},true);
+function replay(){var els=document.querySelectorAll('input,select,textarea');for(var i=0;i<els.length;i++){var t=els[i],d=false;
+if(t.type==='checkbox'||t.type==='radio'){d=t.checked!==t.defaultChecked}else if(t.tagName==='SELECT'){for(var j=0;j<t.options.length;j++){if(t.options[j].selected!==t.options[j].defaultSelected){d=true;break}}}else if(t.type!=='hidden'&&t.type!=='file'){d=t.value!==t.defaultValue}
+if(d){sync(t);t.dispatchEvent(new Event('input',{bubbles:true}));t.dispatchEvent(new Event('change',{bubbles:true}))}}}
+window.addEventListener('pageshow',function(){setTimeout(replay,0)});})();</script><!--SITEKIT:FOOT:END-->
 </body>
 </html>
