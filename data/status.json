@@ -1,8 +1,8 @@
 {
  "result": "updated",
  "coins": 50,
- "stale_skipped": 41,
- "history_snapshots": 82,
- "as_of": "2026-12-18T13:14:22Z",
- "checked_utc": "2026-12-18T13:14:22Z"
+ "stale_skipped": 40,
+ "history_snapshots": 83,
+ "as_of": "2026-12-18T15:53:32Z",
+ "checked_utc": "2026-12-18T15:53:33Z"
 }
